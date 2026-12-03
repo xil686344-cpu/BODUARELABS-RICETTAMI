@@ -1,0 +1,43 @@
+[🇬🇧 English](README.md) · [🇮🇹 Italiano](README.it.md) · [🇪🇸 Español](README.es.md) · [🇫🇷 Français](README.fr.md) · 🇩🇪 **Deutsch**
+
+# RICETTAMI
+
+![RICETTAMI-Demo: Kühlschrank und Rezepte nach Maß](docs/demo-ricettami-de.gif)
+
+Der Kühlschrank-Retter gegen Verschwendung: empfiehlt Rezepte aus den Zutaten,
+die du wirklich zu Hause hast, mit Varianten wenn etwas fehlt.
+
+![Rezepte nach Maß in RICETTAMI](docs/screenshot-ricettami-de.png)
+
+## Funktionsweise
+
+1. Deklariere, was im Kühlschrank ist (mit Ablaufdaten).
+2. Die Engine findet Rezepte mit max. Abdeckung und min. Einkauf.
+3. Fehlt eine Zutat, aber du hast den Ersatz, schlägt sie die **Variante** vor.
+4. Bald ablaufende Zutaten schieben ihre Rezepte nach oben.
+5. Die Einkaufsliste ist nur das, was wirklich fehlt.
+
+## Die Versionen
+
+- **Android** (`android/`) : Kotlin-App, Vorrat in Datei, gleiche Engine, JVM-Tests.
+- **iOS** (`ios/`) : Swift/SwiftUI-App, gleiche Engine, XCTest-Tests.
+- Gemeinsame Daten: `shared/food_db.json` (20 Rezepte, ehrliche Ersetzungen).
+- Vertrag der Engine: `docs/MATCHING.md`. DB-Check in CI.
+
+## Schnellstart
+
+- Android: öffne `android/` in Android Studio und drücke Run.
+- iOS: öffne `ios/` in Xcode (iOS 17+) und starte auf einem echten iPhone.
+- Engine-Tests (Android): `./gradlew :app:testDebugUnitTest`.
+- DB-Check: `python tools/check_db.py`.
+
+## Ehrliche Grenzen
+
+Die Engine hat Unit-Tests, aber der echte Beweis ist deine Küche:
+füge deine Familienrezepte in `shared/food_db.json` hinzu.
+
+## Lizenz
+
+MIT — siehe `LICENSE`.
+
+<p align="center">BoduareLabs ©</p>
