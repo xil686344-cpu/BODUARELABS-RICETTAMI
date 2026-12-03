@@ -38,6 +38,14 @@ and per-ingredient states (have ✓ / swap ≈ / missing ✕).
 The engine is unit-tested, but the real proof is your kitchen:
 add your family recipes to `shared/food_db.json`.
 
+## Monterey on Mac Pro 2013 (Trashcan): TIPS and WORKAROUNDS
+
+Written for this Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — 6-core Xeon, 64 GB RAM, dual AMD FirePro D500 — running macOS Monterey (12.x)**, the last official macOS for this machine. Catalina is still supported: below are extra notes for Monterey.
+
+- **PC on Monterey**: `python -m venv .venv && source .venv/bin/activate && pip install -e "pc[dev]"` with python.org Intel Python; tests run with no network.
+- **Android**: build with Android Studio (a version that still supports Monterey — it bundles Java/JBR, no JDK to install).
+- **WORKAROUND iOS**: `ios/` needs Xcode (max 14.2 on Monterey): fine for personal sideload, newest APIs missing — otherwise use the `pc/` version.
+
 ## License
 
 MIT — see `LICENSE`.
