@@ -17,9 +17,14 @@ for sub_list in [i.get("substitutes", []) for i in db["ingredients"]]:
 
 seen_ids: set[str] = set()
 for r in db["recipes"]:
-    for field in ["id", "name", "time_min", "servings", "ingredients", "steps"]:
+    for field in ["id", "name", "time_min", "servings", "ingredients", "steps", "image"]:
         if field not in r:
             errors.append(f"ricetta {r.get('id', '?')}: manca {field}")
+    if not r.get("steps"):
+        errors.append(f"ricetta {r.get('id', '?')}: passi vuoti")
+    img = Path(__file__).resolve().parent.parent / "android" / "app" / "src" / "main" / "assets" / r.get("image", "")
+    if not str(r.get("image", "")).startswith("dishes/") or not img.is_file():
+        errors.append(f"ricetta {r.get('id', '?')}: immagine mancante {r.get('image', '')}")
     if r["id"] in seen_ids:
         errors.append(f"id duplicato: {r['id']}")
     seen_ids.add(r["id"])
