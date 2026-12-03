@@ -17,9 +17,11 @@ public struct Recipe: Codable {
     public let tags: [String]
     public let ingredients: [RecipeIngredient]
     public let steps: [String]
+    /// Foto del piatto, es. "dishes/carbonara.jpg" (cartella Dishes nel bundle).
+    public let image: String
 
     private enum CodingKeys: String, CodingKey {
-        case id, name, servings, difficulty, tags, ingredients, steps
+        case id, name, servings, difficulty, tags, ingredients, steps, image
         case timeMin = "time_min"
     }
 }
