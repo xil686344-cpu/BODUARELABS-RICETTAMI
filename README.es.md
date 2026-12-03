@@ -6,6 +6,9 @@
 
 El limpia-neveras contra el desperdicio: te sugiere recetas con los
 ingredientes que tienes de verdad en casa, con variantes si falta algo.
+Interfaz de recetario negro: fotos de los platos, pasos uno por uno con
+animación entre páginas y estado de cada ingrediente (tienes ✓ /
+alternativa ≈ / falta ✕).
 
 ![Recetas a medida en RICETTAMI](docs/screenshot-ricettami-es.png)
 
