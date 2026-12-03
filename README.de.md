@@ -6,6 +6,9 @@
 
 Der Kühlschrank-Retter gegen Verschwendung: empfiehlt Rezepte aus den Zutaten,
 die du wirklich zu Hause hast, mit Varianten wenn etwas fehlt.
+Schwarze Kochbuch-Optik: Fotos der Gerichte, Schritte einzeln erklärt mit
+Animation zwischen den Seiten, und Status jeder Zutat (hast du ✓ /
+Ersatz ≈ / fehlt ✕).
 
 ![Rezepte nach Maß in RICETTAMI](docs/screenshot-ricettami-de.png)
 
