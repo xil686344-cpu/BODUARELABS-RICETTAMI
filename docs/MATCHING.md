@@ -5,6 +5,16 @@
 - Dispensa: `{nome_ingrediente → (quantità, scadenza?)}`. La scadenza è una data
   ISO (`YYYY-MM-DD`) o assente. `oggi` è sempre iniettabile (test!).
 - Ricette: `shared/food_db.json`. Ogni ingrediente ha `optional` (default false).
+  Ogni ricetta ha `image` (es. `"dishes/carbonara.jpg"`) + `steps` non vuoti.
+
+## Foto dei piatti (bundled, niente rete)
+
+- Sorgenti: `assets/dishes/*.jpg` (20 foto stile ricettario, fondo scuro).
+- Android: copia in `android/app/src/main/assets/dishes/`, carica con
+  `assets.open(recipe.image)`.
+- iOS: copia in `ios/Ricettami/Dishes/`, aggiungi la cartella al target
+  Xcode e carica con `Bundle.main.path(forResource:ofType:inDirectory:)`.
+- CI (`tools/check_db.py`): fallisce se `image` manca o il file non esiste.
 
 ## Regola di stato (identica ovunque)
 
