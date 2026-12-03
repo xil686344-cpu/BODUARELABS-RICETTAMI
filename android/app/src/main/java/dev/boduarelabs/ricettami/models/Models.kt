@@ -19,6 +19,8 @@ data class Recipe(
     val tags: List<String>,
     val ingredients: List<RecipeIngredient>,
     val steps: List<String>,
+    /** Percorso foto negli assets, es. "dishes/carbonara.jpg". */
+    val image: String = "",
 )
 
 data class PantryItem(
@@ -80,7 +82,8 @@ fun loadFoodDb(json: String): FoodDb {
         val ta = o.optJSONArray("tags")
         if (ta != null) for (j in 0 until ta.length()) tags.add(ta.getString(j))
         recipes.add(Recipe(o.getString("id"), o.getString("name"), o.getInt("time_min"),
-            o.getInt("servings"), o.getString("difficulty"), tags, ings, steps))
+            o.getInt("servings"), o.getString("difficulty"), tags, ings, steps,
+            o.optString("image", "")))
     }
     return FoodDb(subs, recipes)
 }
