@@ -6,6 +6,9 @@
 
 Le vide-frigo anti-gaspillage : il suggère des recettes avec les ingrédients
 que tu as vraiment chez toi, avec variantes quand il manque quelque chose.
+Interface livre de cuisine noir : photos des plats, étapes une par une avec
+animation entre les pages, et état de chaque ingrédient (tu l'as ✓ /
+alternative ≈ / manque ✕).
 
 ![Recettes sur mesure dans RICETTAMI](docs/screenshot-ricettami-fr.png)
 
