@@ -6,6 +6,9 @@
 
 Il pulisci-frigo anti-spreco: ti consiglia ricette in base agli ingredienti
 che hai davvero in casa, con varianti quando manca qualcosa.
+Grafica ricettario nero: foto dei piatti, passi spiegati uno per uno con
+animazione tra le pagine, e stato di ogni ingrediente (ce l'hai ✓ /
+alternativa ≈ / manca ✕).
 
 ![Ricette su misura in RICETTAMI](docs/screenshot-ricettami-it.png)
 
