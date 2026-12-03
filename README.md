@@ -6,6 +6,8 @@
 
 The fridge-cleaner against food waste: it suggests recipes based on the
 ingredients you actually have at home, with variants when something is missing.
+Black cookbook UI: dish photos, step-by-step pages with animated transitions,
+and per-ingredient states (have ✓ / swap ≈ / missing ✕).
 
 ![Tailored recipes in RICETTAMI](docs/screenshot-ricettami-en.png)
 
